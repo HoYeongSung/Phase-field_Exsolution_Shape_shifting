@@ -1,0 +1,6 @@
+numpy
+matplotlib
+# 나중에 phase-field 관련 패키지:
+# fipy
+# scipy
+# numba
